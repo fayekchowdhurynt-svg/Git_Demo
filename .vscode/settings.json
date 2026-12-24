@@ -1,0 +1,10 @@
+{
+    
+    "python.testing.pytestArgs": [
+        "tests",
+        "--headed",
+        "--slowmo=500"
+    ],
+    "python.testing.pytestEnabled": true
+
+}
